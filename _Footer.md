@@ -1,1 +1,0 @@
-Here, you can find an example of what your students will be able to do at the end of the course: https://storymaps.arcgis.com/stories/db7df272dfbe40a8bf8baeaa1aaf90d8
