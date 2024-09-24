@@ -23,3 +23,4 @@ The guide includes four key modules:
 **So, let's get started!**
 
 ![Fogo Island. Credits: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Fogo%2C_Cape_Verde_Islands.jpg/1200px-Fogo%2C_Cape_Verde_Islands.jpg)
+Fogo Island. Credits: Wikipedia
