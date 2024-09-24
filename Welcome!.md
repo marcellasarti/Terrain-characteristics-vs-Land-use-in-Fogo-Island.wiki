@@ -21,3 +21,5 @@ The guide includes four key modules:
 **→** Here, you can find an example of what your students will be able to do at the end of the course: https://storymaps.arcgis.com/stories/db7df272dfbe40a8bf8baeaa1aaf90d8
 
 **So, let's get started!**
+
+![Fogo Island. Credits: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Fogo%2C_Cape_Verde_Islands.jpg/1200px-Fogo%2C_Cape_Verde_Islands.jpg)
