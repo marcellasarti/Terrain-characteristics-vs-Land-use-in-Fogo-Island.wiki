@@ -18,11 +18,11 @@ The guide includes four key modules:
 
 * **Module 4 Statistical analysis**: This module covers essential statistical techniques, including correlation analysis, to understand the relationships between terrain characteristics and land cover classes. For this module, please note that you will need File 2, which is available on GitHub (link).
 
-![](https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/21ffb992618f60ab1d42a0b1b1c1c6b4f13f2874/images/table.png)
+<img src="https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/21ffb992618f60ab1d42a0b1b1c1c6b4f13f2874/images/table.png" alt="Content" width="400"/>
 
 
 **→** Here, you can find an example of what your students will be able to do at the end of the course: https://storymaps.arcgis.com/stories/db7df272dfbe40a8bf8baeaa1aaf90d8
 
 ##  **So, let's get started!**
 
-<img src="https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/bfd0b69a8b84dfb1fdb2d26a89772167f80c718c/images/teaching.png" alt="Descripción" width="300"/>
+<img src="https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/bfd0b69a8b84dfb1fdb2d26a89772167f80c718c/images/teaching.png" alt="Credits: Flaticon" width="300"/>
