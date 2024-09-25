@@ -25,4 +25,4 @@ The guide includes four key modules:
 
 **So, let's get started!**
 
-![](https://www.flaticon.com/free-icon/teaching_5344646?term=teach&page=1&position=3&origin=search&related_id=5344646)
+![](https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/bfd0b69a8b84dfb1fdb2d26a89772167f80c718c/images/teaching.png)
