@@ -25,4 +25,4 @@ The guide includes four key modules:
 
 **So, let's get started!**
 
-![](https://www.flaticon.com/free-animated-icon/teaching_17490038?term=teach&page=1&position=3&origin=search&related_id=17490038)
+![](https://www.flaticon.com/free-icon/teaching_5344646?term=teach&page=1&position=3&origin=search&related_id=5344646)
