@@ -15,7 +15,7 @@ Basic knowledge of statistics and data visualization, and software tools such as
 * Lecturers in the field of ecology, geography, and remote sensing applications E
 * Early-career researchers looking to begin their teaching careers are also encouraged to follow the guide.
 
-## **Learnining outcomes** <img src="https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/2d488224cf8ff7f6b11754a2ce2c56613dbd731f/images/idea.png" alt="Credits: Flaticon" width="40"/>
+## **General learnining outcomes** <img src="https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/2d488224cf8ff7f6b11754a2ce2c56613dbd731f/images/idea.png" alt="Credits: Flaticon" width="40"/>
 **After completing the guide, the professor should be able to:**
 
 * Design lesson plans incorporating real-world data and GIS tools to enhance students' understanding of land cover and terrain characteristics.
