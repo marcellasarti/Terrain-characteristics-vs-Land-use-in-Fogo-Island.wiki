@@ -1,4 +1,4 @@
-**# Index**
+# **Index**
 
 
 1. [Welcome!](https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island.wiki.git)
