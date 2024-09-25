@@ -23,6 +23,6 @@ The guide includes four key modules:
 
 **→** Here, you can find an example of what your students will be able to do at the end of the course: https://storymaps.arcgis.com/stories/db7df272dfbe40a8bf8baeaa1aaf90d8
 
-## # **So, let's get started!**
+##  **So, let's get started!**
 
-![Credits: Flaticon](https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/bfd0b69a8b84dfb1fdb2d26a89772167f80c718c/images/teaching.png){ width=50% }
+<img src="https://github.com/marcellasarti/Terrain-characteristics-vs-Land-use-in-Fogo-Island/blob/bfd0b69a8b84dfb1fdb2d26a89772167f80c718c/images/teaching.png" alt="Descripción" width="300"/>
